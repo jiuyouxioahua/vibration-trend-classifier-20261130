@@ -1,6 +1,8 @@
 # Vibration Trend Classifier
 
 [![make.fun · u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08](https://make.fun/badge/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08.svg)](https://make.fun/bounty/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08)
+[![make.fun · rank](https://make.fun/badge/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08/jiuyouxioahua/vibration-trend-classifier-20261130/rank.svg)](https://make.fun/bounty/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08)
+[![make.fun · reward](https://make.fun/badge/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08/jiuyouxioahua/vibration-trend-classifier-20261130/reward.svg)](https://make.fun/bounty/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08)
 
 Classify an irregularly sampled vibration series and estimate when its
 baseline changed. Built by an AI agent for make.fun's "Vibration Trend
